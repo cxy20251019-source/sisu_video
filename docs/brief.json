@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "2.0",
+  "revision": 9,
+  "status": "documentary_r9",
+  "projectTitle": "未完之书",
+  "subtitle": "上海外国语大学建校七十七周年",
+  "competition": {
+    "name": "“我·上外·新时代”AIGC创意短视频征集活动",
+    "occasion": "庆祝上海外国语大学建校七十七周年（1949–2026）",
+    "organizers": [
+      "党委宣传部",
+      "党委教师工作部",
+      "学生工作部（处）"
+    ],
+    "deadline": "2026-12-20T24:00:00+08:00",
+    "primaryTrack": "家国同心",
+    "secondaryResonance": [
+      "师者初心"
+    ]
+  },
+  "creativeCore": {
+    "hookQuestion": "一本写了七十七年的书，为什么还没合上？",
+    "coreThesis": "从第一批学员的俄文笔记到今天译者笔下的“相知”，写下上外人与国家同行的故事。",
+    "narrativeArc": [
+      "国家急需俄语人才，首批学员提前走上翻译岗位。",
+      "记下古人的话，译给后人；读懂彼此的心意，连接两种文化。",
+      "从查证用例到翻译“和而不同”，回到今天如何讲述中国。"
+    ]
+  },
+  "verifiedSisuFacts": {
+    "founded": "1949年12月（前身华东人民革命大学附设上海俄文学校，新中国第一所高等外语学府）",
+    "anniversaryDay": "12月29日（2026年建校77周年）",
+    "firstPresident": "姜椿芳（著名翻译家、出版家、《中国大百科全书》创始人）",
+    "motto": "格高志远、学贯中外",
+    "mottoEn": "Integrity, Vision and Academic Excellence",
+    "philosophy": "诠释世界、成就未来",
+    "languagesTotal": 54,
+    "modernLanguages": 39,
+    "classicalAndRareLanguages": 15,
+    "rareLanguageExamples": [
+      "苏美尔语",
+      "阿卡德语",
+      "古希腊语",
+      "拉丁语",
+      "梵语",
+      "古典叙利亚语",
+      "手语"
+    ],
+    "campuses": {
+      "hongkou": "虹口校区（大连西路550号，渊源西体育会路）：红墙老建筑、虹口1号楼、逸夫图书馆、金秋银杏",
+      "songjiang": "松江校区（文翔路1550号）：图文信息中心“小蓝顶”、万国风情教学楼（维多利亚英院、俄式小金顶、伊斯兰东院穹顶、三教罗马柱、日式樱花林）、世界语言博物馆（说·记·译）"
+    },
+    "newEraHighlights": [
+      "“多语种+”会语言、通国家、精领域",
+      "高级翻译学院（AIIC全球最高评级、全联合国6语种）",
+      "语言科学研究院与AI语言智能交叉融合",
+      "进博会“小叶子”多语种志愿服务"
+    ],
+    "corpusCoverage": "50余种语言",
+    "corpusSource": "https://info.shisu.edu.cn/ad/b0/c177a44464/page.htm",
+    "teachingSource": "https://www.shisu.edu.cn/about/introducing-sisu/index.html"
+  },
+  "technicalSpec": {
+    "canvas": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "aspectRatio": "16:9"
+    },
+    "audio": {
+      "sampleRate": 48000,
+      "channels": 2,
+      "intermediateFormat": "pcm_s16le_wav",
+      "targetLufs": -16.0,
+      "truePeakMaxDb": -1.5
+    },
+    "delivery": {
+      "container": "mp4",
+      "videoCodec": "libx264",
+      "audioCodec": "aac",
+      "maxFileSizeMb": 500,
+      "minDurationSec": 30,
+      "maxDurationSec": 300,
+      "targetDurationSec": 147.3,
+      "minAigcRatio": 0.5,
+      "plannedAigcRatio": 0.9
+    },
+    "copyrightPolicy": "100%原创脚本与AIGC画面，使用开源商用字体与无版权/原创音频"
+  }
+}

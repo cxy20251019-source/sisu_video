@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0",
+  "pathBase": "project",
+  "assets": [
+    {
+      "id": "v_S01",
+      "type": "video",
+      "path": "assets/cinema/S01.mp4"
+    },
+    {
+      "id": "v_S02",
+      "type": "video",
+      "path": "assets/cinema/S02.mp4"
+    },
+    {
+      "id": "v_S03",
+      "type": "video",
+      "path": "assets/cinema/S03.mp4"
+    },
+    {
+      "id": "v_S04b",
+      "type": "video",
+      "path": "assets/cinema/S04b.mp4"
+    },
+    {
+      "id": "v_S05",
+      "type": "video",
+      "path": "assets/cinema/S05.mp4"
+    },
+    {
+      "id": "v_S07",
+      "type": "video",
+      "path": "assets/cinema/S07.mp4"
+    },
+    {
+      "id": "v_S08",
+      "type": "video",
+      "path": "assets/cinema/S08.mp4"
+    },
+    {
+      "id": "v_S09",
+      "type": "video",
+      "path": "assets/cinema/S09.mp4"
+    },
+    {
+      "id": "v_S11",
+      "type": "video",
+      "path": "assets/cinema/S11.mp4"
+    },
+    {
+      "id": "v_DC01",
+      "type": "video",
+      "path": "assets/cinema/DC01.mp4"
+    },
+    {
+      "id": "v_S13",
+      "type": "video",
+      "path": "assets/cinema/S13.mp4"
+    },
+    {
+      "id": "v_S14",
+      "type": "video",
+      "path": "assets/cinema/S14.mp4"
+    },
+    {
+      "id": "v_S16",
+      "type": "video",
+      "path": "assets/cinema/S16.mp4"
+    },
+    {
+      "id": "v_S17",
+      "type": "video",
+      "path": "assets/cinema/S17.mp4"
+    },
+    {
+      "id": "v_S18",
+      "type": "video",
+      "path": "assets/cinema/S18.mp4"
+    }
+  ]
+}

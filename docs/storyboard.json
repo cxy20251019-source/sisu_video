@@ -1,0 +1,351 @@
+{
+  "schemaVersion": "2.0",
+  "revision": 9,
+  "status": "documentary_r9",
+  "title": "未完之书",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "visualId": "v_S01",
+      "engine": "3d_webgl",
+      "durationSec": 8.6,
+      "transitionOut": {
+        "type": "cut",
+        "durationSec": 0.0
+      },
+      "intent": "沿星轨推进，保留原片光门接书封"
+    },
+    {
+      "id": "S02",
+      "visualId": "v_S02",
+      "engine": "3d_webgl",
+      "durationSec": 10.4,
+      "transitionOut": {
+        "type": "fade",
+        "durationSec": 0.5333333333333333
+      },
+      "intent": "读本“理解”转到冬夜窗灯",
+      "overlayBadge": "艺术再现 · AIGC"
+    },
+    {
+      "id": "S03",
+      "visualId": "v_S03",
+      "engine": "3d_webgl",
+      "durationSec": 8.8,
+      "transitionOut": {
+        "type": "fade",
+        "durationSec": 0.7333333333333333
+      },
+      "intent": "窗内暖光叠接台灯光源",
+      "overlayBadge": "1949 年冬 · 上海"
+    },
+    {
+      "id": "S04b",
+      "visualId": "v_S04b",
+      "engine": "3d_webgl",
+      "durationSec": 11.4,
+      "transitionOut": {
+        "type": "cut",
+        "durationSec": 0.0
+      },
+      "intent": "夜读的灯和笔记，带出提前毕业的学员为翻译备课的往事。",
+      "overlayBadge": "情景再现 · AIGC"
+    },
+    {
+      "id": "S05",
+      "visualId": "v_S05",
+      "engine": "3d_webgl",
+      "durationSec": 9.8,
+      "transitionOut": {
+        "type": "cut",
+        "durationSec": 0.0
+      },
+      "intent": "沿水面弧线靠近图书馆，末段加速进入拱门"
+    },
+    {
+      "id": "S07",
+      "visualId": "v_S07",
+      "engine": "3d_webgl",
+      "durationSec": 13.033333333333333,
+      "transitionOut": {
+        "type": "cut",
+        "durationSec": 0.0
+      },
+      "intent": "向展柜减速靠近，退至柱廊全景后接穹顶"
+    },
+    {
+      "id": "S08",
+      "visualId": "v_S08",
+      "engine": "3d_webgl",
+      "durationSec": 8.733333333333333,
+      "transitionOut": {
+        "type": "cut",
+        "durationSec": 0.0
+      },
+      "intent": "“说、记、译”依次显现，回答为什么今天仍要学古代语言。"
+    },
+    {
+      "id": "S09",
+      "visualId": "v_S09",
+      "engine": "3d_webgl",
+      "durationSec": 9.2,
+      "transitionOut": {
+        "type": "cut",
+        "durationSec": 0.0
+      },
+      "intent": "从认识到相知，解释红笔为什么在稿纸上写下“相知”。"
+    },
+    {
+      "id": "S11",
+      "visualId": "v_S11",
+      "engine": "3d_webgl",
+      "durationSec": 9.4,
+      "transitionOut": {
+        "type": "cut",
+        "durationSec": 0.0
+      },
+      "intent": "译词卡上改过的字，拉开为连接两种文化的桥。"
+    },
+    {
+      "id": "DC01",
+      "visualId": "v_DC01",
+      "engine": "3d_webgl",
+      "durationSec": 8.8,
+      "transitionOut": {
+        "type": "fade",
+        "durationSec": 0.23333333333333334
+      },
+      "intent": "从两岸的往来到地球仪，讲中国故事，也倾听对方的故事。"
+    },
+    {
+      "id": "S13",
+      "visualId": "v_S13",
+      "engine": "3d_webgl",
+      "durationSec": 11.466666666666667,
+      "transitionOut": {
+        "type": "cut",
+        "durationSec": 0.0
+      },
+      "intent": "语料资源覆盖五十余种语言，由语境对词义的影响引到下一镜。",
+      "overlayBadge": "概念演示 · AIGC"
+    },
+    {
+      "id": "S14",
+      "visualId": "v_S14",
+      "engine": "3d_webgl",
+      "durationSec": 13.5,
+      "transitionOut": {
+        "type": "cut",
+        "durationSec": 0
+      },
+      "intent": "展厅移出画面，夜色中的小蓝顶接拂晓校园",
+      "overlayBadge": "概念演示 · AIGC"
+    },
+    {
+      "id": "S17",
+      "visualId": "v_S17",
+      "engine": "3d_webgl",
+      "durationSec": 8.466666666666667,
+      "transitionOut": {
+        "type": "cut",
+        "durationSec": 0
+      },
+      "intent": "从同一座小蓝顶接到清晨校园，弦乐起势回到书页"
+    },
+    {
+      "id": "S16",
+      "visualId": "v_S16",
+      "engine": "3d_webgl",
+      "durationSec": 8.266666666666667,
+      "transitionOut": {
+        "type": "fadeblack",
+        "durationSec": 0.8666666666666667
+      },
+      "intent": "校训与印着校训的书页相合，短暂淡出后落片名"
+    },
+    {
+      "id": "S18",
+      "visualId": "v_S18",
+      "engine": "3d_webgl",
+      "durationSec": 9.8,
+      "intent": "落版与音乐尾音"
+    }
+  ],
+  "utterances": [
+    {
+      "id": "U01",
+      "shotId": "S01",
+      "offsetSec": 1.2,
+      "pauseAfterMs": 0,
+      "text": "这是一本写了七十七年，仍未合上的书。",
+      "subtitleText": [
+        "这是一本写了七十七年，仍未合上的书。"
+      ]
+    },
+    {
+      "id": "U02",
+      "shotId": "S02",
+      "offsetSec": 0.46,
+      "pauseAfterMs": 0,
+      "text": "上外最早的学生，读过一本《俄文读本》。封面上的“贺青”，就是首任校长姜椿芳。",
+      "subtitleText": [
+        "上外最早的学生，读过一本《俄文读本》。",
+        "封面上的“贺青”，就是首任校长姜椿芳。"
+      ]
+    },
+    {
+      "id": "U03",
+      "shotId": "S03",
+      "offsetSec": 0.16,
+      "pauseAfterMs": 0,
+      "text": "一九四九年冬，新中国急需俄语人才。上海俄文学校，就这样诞生了。",
+      "subtitleText": [
+        "一九四九年冬，新中国急需俄语人才。",
+        "上海俄文学校，就这样诞生了。"
+      ]
+    },
+    {
+      "id": "U04",
+      "shotId": "S04b",
+      "offsetSec": 0.62,
+      "pauseAfterMs": 0,
+      "text": "第二年夏天，二十多名学员提前毕业，当上了翻译。为了译准一个个术语，他们常常备课到深夜。",
+      "subtitleText": [
+        "第二年夏天，二十多名学员提前毕业，当上了翻译。",
+        "为了译准一个个术语，他们常常备课到深夜。"
+      ]
+    },
+    {
+      "id": "U05",
+      "shotId": "S05",
+      "offsetSec": 0.44,
+      "pauseAfterMs": 0,
+      "text": "从虹口到松江，从一门俄语起步，今天，上外已开设五十四种语言的课程。",
+      "subtitleText": [
+        "从虹口到松江，从一门俄语起步，",
+        "今天，上外已开设五十四种语言的课程。"
+      ]
+    },
+    {
+      "id": "U06",
+      "shotId": "S07",
+      "offsetSec": -0.04,
+      "pauseAfterMs": 0,
+      "text": "其中，十五门是冷门绝学。苏美尔语、梵语、古希腊语、拉丁语……今天，为什么还要学这些古老的语言？",
+      "subtitleText": [
+        "其中，十五门是冷门绝学。",
+        "苏美尔语、梵语、古希腊语、拉丁语……",
+        "今天，为什么还要学这些古老的语言？"
+      ],
+      "rate": "-16%"
+    },
+    {
+      "id": "U07",
+      "shotId": "S08",
+      "offsetSec": 0.12,
+      "pauseAfterMs": 0,
+      "text": "古人说过的话，记下来，便能穿过岁月。译出来，还能越过山海。",
+      "subtitleText": [
+        "古人说过的话，记下来，便能穿过岁月。",
+        "译出来，还能越过山海。"
+      ]
+    },
+    {
+      "id": "U08",
+      "shotId": "S09",
+      "offsetSec": 0.36,
+      "pauseAfterMs": 0,
+      "text": "见过一面，便算认识。你听懂了我，我也听懂了你，这才叫相知。",
+      "subtitleText": [
+        "见过一面，便算认识。",
+        "你听懂了我，我也听懂了你，这才叫相知。"
+      ]
+    },
+    {
+      "id": "U09",
+      "shotId": "S11",
+      "offsetSec": 0.22,
+      "pauseAfterMs": 0,
+      "text": "一个词，几番推敲。译者就在两种文化之间，架起了一座桥。",
+      "subtitleText": [
+        "一个词，几番推敲。",
+        "译者就在两种文化之间，架起了一座桥。"
+      ],
+      "rate": "-19%"
+    },
+    {
+      "id": "U10",
+      "shotId": "DC01",
+      "offsetSec": 0.24,
+      "pauseAfterMs": 0,
+      "text": "要把中国的故事讲给远方的人听，也得先听听，他们怎样讲自己的故事。",
+      "subtitleText": [
+        "要把中国的故事讲给远方的人听，",
+        "也得先听听，他们怎样讲自己的故事。"
+      ]
+    },
+    {
+      "id": "U11",
+      "shotId": "S13",
+      "offsetSec": 0.32,
+      "pauseAfterMs": 0,
+      "text": "想弄清一个词该怎么用，译者会去查找真实的用例。上外的语料库，覆盖五十余种语言。",
+      "subtitleText": [
+        "想弄清一个词该怎么用，译者会去查找真实的用例。",
+        "上外的语料库，覆盖五十余种语言。"
+      ]
+    },
+    {
+      "id": "U12",
+      "shotId": "S14",
+      "offsetSec": 0.25,
+      "pauseAfterMs": 0,
+      "text": "把“和而不同”译给世界，上外的语言科学大模型，也得读懂这层意思。彼此不同，依然可以和睦相处。",
+      "subtitleText": [
+        "把“和而不同”译给世界，",
+        "上外的语言科学大模型，也得读懂这层意思。",
+        "彼此不同，依然可以和睦相处。"
+      ]
+    },
+    {
+      "id": "U13",
+      "shotId": "S17",
+      "offsetSec": -0.49333333333333335,
+      "pauseAfterMs": 0,
+      "text": "当年，年轻人学俄语，读懂世界。今天，我们还要用世界听得懂的话，讲述中国。",
+      "subtitleText": [
+        "当年，年轻人学俄语，读懂世界。",
+        "今天，我们还要用世界听得懂的话，讲述中国。"
+      ]
+    },
+    {
+      "id": "U14",
+      "shotId": "S16",
+      "offsetSec": 1.0666666666666667,
+      "pauseAfterMs": 0,
+      "text": "格高志远，学贯中外。诠释世界，成就未来。",
+      "subtitleText": [
+        "格高志远，学贯中外。",
+        "诠释世界，成就未来。"
+      ]
+    },
+    {
+      "id": "U15",
+      "shotId": "S18",
+      "offsetSec": 0.55,
+      "pauseAfterMs": 0,
+      "text": "上海外国语大学，七十七载与家国同行。《未完之书》，正写到你这一页。",
+      "subtitleText": [
+        "上海外国语大学，七十七载与家国同行。",
+        "《未完之书》，正写到你这一页。"
+      ]
+    }
+  ],
+  "theme": "家国同心",
+  "mottoInCaptionsOnly": true
+}

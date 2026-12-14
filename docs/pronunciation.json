@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "2.0",
+  "entries": [
+    { "term": "上外", "reading": "shàng wài", "notes": "上海外国语大学简称" },
+    { "term": "SISU", "reading": "西苏 / S-I-S-U", "notes": "中文旁白中尽量使用“上外”或“上海外国语大学”，避免生硬中英混读" },
+    { "term": "姜椿芳", "reading": "jiāng chūn fāng", "notes": "首任校长，注意“椿”读 chūn" },
+    { "term": "格高志远", "reading": "gé gāo zhì yuǎn", "notes": "校训前半句，停顿庄重" },
+    { "term": "学贯中外", "reading": "xué guàn zhōng wài", "notes": "校训后半句，重音落在“贯”与“中外”" },
+    { "term": "苏美尔语", "reading": "sū měi ěr yǔ", "notes": "冷门绝学代表" },
+    { "term": "楔形文字", "reading": "xiē xíng wén zì", "notes": "注意“楔”读 xiē（非 qì）" },
+    { "term": "梵语", "reading": "fàn yǔ", "notes": "注意“梵”读 fàn" },
+    { "term": "同传", "reading": "tóng chuán", "notes": "同声传译简称" },
+    { "term": "多语种+", "reading": "多语种加", "notes": "口播写“多语种加”，字幕可显示“多语种+”" }
+  ]
+}

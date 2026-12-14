@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "2.0",
+  "timeBase": "utterance_samples",
+  "sampleRate": 48000,
+  "cues": [
+    {
+      "utteranceId": "U01",
+      "text": "这是一本写了七十七年，仍未合上的书。",
+      "startSample": 5128,
+      "endSample": 199402
+    },
+    {
+      "utteranceId": "U02",
+      "text": "上外最早的学生，读过一本《俄文读本》。",
+      "startSample": 5128,
+      "endSample": 199930
+    },
+    {
+      "utteranceId": "U02",
+      "text": "封面上的“贺青”，就是首任校长姜椿芳。",
+      "startSample": 218182,
+      "endSample": 417230
+    },
+    {
+      "utteranceId": "U03",
+      "text": "一九四九年冬，新中国急需俄语人才。",
+      "startSample": 5128,
+      "endSample": 204022
+    },
+    {
+      "utteranceId": "U03",
+      "text": "上海俄文学校，就这样诞生了。",
+      "startSample": 222272,
+      "endSample": 396094
+    },
+    {
+      "utteranceId": "U04",
+      "text": "第二年夏天，二十多名学员提前毕业，当上了翻译。",
+      "startSample": 5128,
+      "endSample": 252430
+    },
+    {
+      "utteranceId": "U04",
+      "text": "为了译准一个个术语，他们常常备课到深夜。",
+      "startSample": 270682,
+      "endSample": 477910
+    },
+    {
+      "utteranceId": "U05",
+      "text": "从虹口到松江，从一门俄语起步，",
+      "startSample": 5128,
+      "endSample": 172172
+    },
+    {
+      "utteranceId": "U05",
+      "text": "今天，上外已开设五十四种语言的课程。",
+      "startSample": 172172,
+      "endSample": 368492
+    },
+    {
+      "utteranceId": "U06",
+      "text": "其中，十五门是冷门绝学。",
+      "startSample": 5258,
+      "endSample": 161556
+    },
+    {
+      "utteranceId": "U06",
+      "text": "苏美尔语、梵语、古希腊语、拉丁语……",
+      "startSample": 181428,
+      "endSample": 391428
+    },
+    {
+      "utteranceId": "U06",
+      "text": "今天，为什么还要学这些古老的语言？",
+      "startSample": 391428,
+      "endSample": 584178
+    },
+    {
+      "utteranceId": "U07",
+      "text": "古人说过的话，记下来，便能穿过岁月。",
+      "startSample": 5128,
+      "endSample": 200614
+    },
+    {
+      "utteranceId": "U07",
+      "text": "译出来，还能越过山海。",
+      "startSample": 218864,
+      "endSample": 351092
+    },
+    {
+      "utteranceId": "U08",
+      "text": "见过一面，便算认识。",
+      "startSample": 5128,
+      "endSample": 130386
+    },
+    {
+      "utteranceId": "U08",
+      "text": "你听懂了我，我也听懂了你，这才叫相知。",
+      "startSample": 148636,
+      "endSample": 359958
+    },
+    {
+      "utteranceId": "U09",
+      "text": "一个词，几番推敲。",
+      "startSample": 5362,
+      "endSample": 116580
+    },
+    {
+      "utteranceId": "U09",
+      "text": "译者就在两种文化之间，架起了一座桥。",
+      "startSample": 137778,
+      "endSample": 358542
+    },
+    {
+      "utteranceId": "U10",
+      "text": "要把中国的故事讲给远方的人听，",
+      "startSample": 5128,
+      "endSample": 162628
+    },
+    {
+      "utteranceId": "U10",
+      "text": "也得先听听，他们怎样讲自己的故事。",
+      "startSample": 162628,
+      "endSample": 338492
+    },
+    {
+      "utteranceId": "U11",
+      "text": "想弄清一个词该怎么用，译者会去查找真实的用例。",
+      "startSample": 5128,
+      "endSample": 233340
+    },
+    {
+      "utteranceId": "U11",
+      "text": "上外的语料库，覆盖五十余种语言。",
+      "startSample": 250910,
+      "endSample": 434274
+    },
+    {
+      "utteranceId": "U12",
+      "text": "把“和而不同”译给世界，",
+      "startSample": 5128,
+      "endSample": 104672
+    },
+    {
+      "utteranceId": "U12",
+      "text": "上外的语言科学大模型，也得读懂这层意思。",
+      "startSample": 104672,
+      "endSample": 321976
+    },
+    {
+      "utteranceId": "U12",
+      "text": "彼此不同，依然可以和睦相处。",
+      "startSample": 340228,
+      "endSample": 494956
+    },
+    {
+      "utteranceId": "U13",
+      "text": "当年，年轻人学俄语，读懂世界。",
+      "startSample": 5128,
+      "endSample": 189022
+    },
+    {
+      "utteranceId": "U13",
+      "text": "今天，我们还要用世界听得懂的话，讲述中国。",
+      "startSample": 207272,
+      "endSample": 444502
+    },
+    {
+      "utteranceId": "U14",
+      "text": "格高志远，学贯中外。",
+      "startSample": 5128,
+      "endSample": 135158
+    },
+    {
+      "utteranceId": "U14",
+      "text": "诠释世界，成就未来。",
+      "startSample": 153410,
+      "endSample": 276774
+    },
+    {
+      "utteranceId": "U15",
+      "text": "上海外国语大学，七十七载与家国同行。",
+      "startSample": 5128,
+      "endSample": 222432
+    },
+    {
+      "utteranceId": "U15",
+      "text": "《未完之书》，正写到你这一页。",
+      "startSample": 240682,
+      "endSample": 395410
+    }
+  ]
+}
